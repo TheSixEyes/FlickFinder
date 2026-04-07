@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">OMDb Movie Search</string>
+    <string name="search_hint">Search movies, series, episodes…</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_back_search">Back to Search</string>
+    <string name="btn_back_detail">Back to Details</string>
+    <string name="tap_poster_hint">Tap poster to view full image</string>
+    <string name="section_additional">Additional Information</string>
+    <string name="poster_desc">Movie poster</string>
+    <string name="no_poster">No poster available</string>
+</resources>
